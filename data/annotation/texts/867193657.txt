@@ -1,0 +1,26 @@
+Aprova o Regulamento do Documento Único de Cobrança.
+
+O Regime da Tesouraria do Estado, aprovado pelo Decreto-Lei n.º 191/99, de 5 de junho, na redação que lhe foi dada pela Lei n.º 3-B/2000, de 4 de abril, e pela Lei n.º 107-B/2003, de 31 de dezembro, estabelece no n.º 2 do artigo 12.º que, por portaria do Ministro das Finanças, são aprovados o modelo e as instruções de preenchimento e processamento do Documento Único de Cobrança (DUC).
+O DUC constitui um elemento fundamental na gestão da tesouraria do Estado na perspetiva da entrada de fundos e, como tal, revela-se essencial para o bom funcionamento da Rede de Cobranças do Estado (RCE).
+Por outro lado, a utilização do DUC promove a centralização de fundos, contribuindo para a otimização da gestão da liquidez e do financiamento, objetivo estratégico do Estado, prosseguido pela Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E.
+A constante evolução tecnológica e a possibilidade de alargamento da RCE a outras Entidades Administradoras de Receita (EAR), privilegiando o recurso a meios eletrónicos para a concretização de pagamentos e recebimentos, determinam a necessidade de adaptação do Regulamento do Documento Único de Cobrança, aprovado pela Portaria n.º 1423-I/2003, de 31 de dezembro.
+As alterações ora consagradas ao Regulamento do Documento Único de Cobrança asseguram a adaptabilidade e a fácil aplicação do DUC, face ao crescente universo de diferentes clientes, designadamente os municípios, na sequência do quadro legal representado pelo Decreto-Lei n.º 10/2024, de 8 de janeiro, que, entre outros aspetos, alterou o artigo 3.º do Regime Jurídico da Urbanização e Edificação, resultando dessa alteração que o pagamento das taxas devidas a essas entidades só pode ser efetuado através de DUC, por meios eletrónicos próprios ou com recurso à Plataforma de Pagamentos da Administração Pública.
+Aproveita-se o ensejo para substituir as referências à então Direção-Geral do Tesouro ainda constantes da Portaria n.º 1423-I/2003, passando a constar nos preceitos aplicáveis a Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., que constitui a entidade gestora da Rede de Cobranças do Estado.
+Assim:
+Manda o Governo, pelo Ministro de Estado e das Finanças, nos termos do n.º 2 do artigo 12.º do Regime da Tesouraria do Estado, aprovado pelo Decreto-Lei n.º 191/99, de 5 de junho, na redação dada pela Lei n.º 3-B/2000, de 4 de abril, e pela Lei n.º 107-B/2003, de 31 de dezembro, o seguinte:
+1.º É aprovado o Regulamento do Documento Único de Cobrança, anexo à presente portaria, que dela faz parte integrante.
+2.º É revogada a Portaria n.º 1423-I/2003, de 31 de dezembro, que aprovou o Regulamento do Documento Único de Cobrança.
+3.º A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+ANEXO
+Regulamento do Documento Único de Cobrança
+Artigo 1.º
+Âmbito
+1 - O disposto no presente Regulamento aplica-se, no território nacional, a todas as entradas de fundos na tesouraria do Estado, quer sejam relativas a receitas do Estado, quer se relacionem com operações específicas do Tesouro.
+2 - O Documento Único de Cobrança (DUC) pode ser pago em toda a Rede de Cobranças do Estado (RCE), nos termos do artigo 6.º do Regime da Tesouraria do Estado, aprovado pelo Decreto-Lei n.º 191/99, de 5 de junho, na redação dada pela Lei n.º 3-B/2000, de 4 de abril, e pela Lei n.º 107-B/2003, de 31 de dezembro.
+Artigo 2.º
+Documento Único de Cobrança
+1 - O DUC é constituído pelo conjunto de informação que suporta o pagamento a efetuar na RCE, podendo apresentar-se desmaterializado.
+2 - A informação a que se refere o número anterior é constituída por uma referência para pagamento, com 15 posições numéricas, que permite a identificação da Entidade Administradora de Receita (EAR).
+3 - O DUC permite à EAR a identificação dos valores em dívida, a monitorização do prazo para o seu pagamento e a afetação orçamental da respetiva cobrança.
+4 - A referência para pagamento contém os elementos essenciais ao controlo da cobrança.
+5 - Para além d
