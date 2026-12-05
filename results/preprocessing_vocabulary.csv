@@ -1,0 +1,7 @@
+step,tokens,vocabulary,vocabulary vs. step 1
+1. whitespace split,3007252,105321,100%
+2. regex tokens (letters only),2845617,44302,42%
+3. + lower-case,2845617,36000,34%
+4. + stop words removed,1538064,35814,34%
+5a. + RSLP stemming,1538064,17637,17%
+5b. + spaCy lemmatisation (instead of 5a),1493493,27944,27%

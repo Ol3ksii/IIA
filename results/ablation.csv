@@ -1,0 +1,13 @@
+task,model,variant,F1-macro CV,sd,Δ vs reference
+A. act type,Linear SVM (TF-IDF),"reference (summary + body, 1–2-grams, stems)",0.9523759427915909,0.011338202847449129,0.0
+A. act type,Linear SVM (TF-IDF),summary only,0.7931730069178766,0.0181754678159241,-0.15920293587371426
+A. act type,Linear SVM (TF-IDF),body only,0.952994065638816,0.009859449486209235,0.0006181228472250666
+A. act type,Linear SVM (TF-IDF),without formulas and institution names,0.8975334137298285,0.01698634775315054,-0.054842529061762346
+A. act type,Linear SVM (TF-IDF),stop words kept (lower-case tokens),0.9479188448047561,0.01916293455145438,-0.0044570979868348015
+A. act type,Linear SVM (TF-IDF),unigrams only,0.91537786399276,0.01563854028791107,-0.03699807879883088
+B. issuing entity,Linear SVM (TF-IDF),"reference (summary + body, 1–2-grams, stems)",0.9488483105284745,0.05568801583537979,0.0
+B. issuing entity,Linear SVM (TF-IDF),summary only,0.834828888345932,0.05928747645960571,-0.11401942218254246
+B. issuing entity,Linear SVM (TF-IDF),body only,0.9758318758493745,0.024244350214753563,0.02698356532089996
+B. issuing entity,Linear SVM (TF-IDF),without formulas and institution names,0.9260377952519867,0.034772774099476135,-0.02281051527648781
+B. issuing entity,Linear SVM (TF-IDF),stop words kept (lower-case tokens),0.9466597848608934,0.056346554278378036,-0.0021885256675810982
+B. issuing entity,Linear SVM (TF-IDF),unigrams only,0.9355827011572305,0.054796323393623995,-0.013265609371243992

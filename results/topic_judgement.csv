@@ -1,0 +1,21 @@
+topic,topic_name,n_acts,top10_consistent,random10_consistent,verdict,suggested_name,notes,judged_by
+0,Labour: extension of collective agreements,188,10,10,coherent,,,IA-rascunho
+1,Ambassadors (appointment/exoneration),175,10,7,coherent,Presidential appointments (mostly ambassadors),"also other presidential appointments (Procurador-Geral, Secretário de Estado, UN post)",IA-rascunho
+2,Legal regimes (creation/amendment),189,10,9,coherent,,one remuneration act; topic is defined by the phrase 'regime jurídico' (form) rather than a subject,IA-rascunho
+3,Military promotions,137,10,10,coherent,,,IA-rascunho
+4,Public spending authorisations,347,10,10,coherent,,,IA-rascunho
+5,International conventions (notices),77,10,7,coherent,,Apostille-convention notices plus acts about Portuguese services abroad,IA-rascunho
+6,Organisation of public bodies,187,10,3,mixed (catch-all),"Approval of plans, strategies and models","catch-all around 'aprova' (plans, strategies, forms, models); only some acts organise public bodies",IA-rascunho
+7,Agriculture (CAP / PEPAC),121,10,5,mixed (catch-all),,"mix of PEPAC/CAP with other EU-funded plans (PRR, waste plan), coins, an inquiry",IA-rascunho
+8,Technical regulations (legal metrology),119,10,3,mixed (catch-all),"Regulations (regulamentos), incl. legal metrology","really 'Regulamentos' of any kind (incentive schemes, uniforms, municipal police), not only metrology",IA-rascunho
+9,President's official travel,30,10,8,coherent,,"two acts matched on the word 'deslocação' (pregnant women, teachers)",IA-rascunho
+10,Health services (ULS),93,10,6,mixed (catch-all),,"health plus other 'financing formula' acts (decentralisation fund, TEN-T, irrigation)",IA-rascunho
+11,Parliamentary recommendations to the Government,248,10,9,coherent,,homogeneous by form (Recomenda ao Governo); subjects vary,IA-rascunho
+12,Autonomous regions: budgets and assemblies,175,10,7,coherent,Autonomous regions and elections,"autonomous regions plus elections (Conselho de Estado, CES, freguesia result maps)",IA-rascunho
+13,Statutes of professional orders,60,10,2,mixed (catch-all),Statutes (estatutos) of bodies and careers,"any 'estatuto' (careers, tax benefits, foundations, courts); professional orders only in the top documents",IA-rascunho
+14,International agreements,185,10,7,coherent,,"one school-statute and one water-perimeter act, one condemnation resolution",IA-rascunho
+15,Labour: unions and sectors,97,10,2,mixed (catch-all),Designations and miscellaneous (incl. agriculture collective agreements),"catch-all: designations, elections, strategies; collective agreements only at the top",IA-rascunho
+16,Corrections (retifications),76,10,9,coherent,,one non-retification act,IA-rascunho
+17,Support and training programmes,336,10,4,mixed (catch-all),"Creation of programmes, funds and agencies","catch-all around 'cria'/'programa' (agencies, funds, vaccination, registry)",IA-rascunho
+18,Taxes and fees,318,10,2,mixed (catch-all),"Remunerations, pensions and taxes","top documents are all fuel-tax updates; the rest are pensions, salaries, divorce law, a court ruling",IA-rascunho
+19,Transposition of EU directives,133,10,8,coherent,,one retification and one election,IA-rascunho

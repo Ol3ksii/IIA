@@ -1,0 +1,17 @@
+step,seconds,notes
+Pre-processing: tokenise + stop words + RSLP stemming (all acts),1.7,
+"Pre-processing: spaCy lemmatisation (all acts, 4 processes)",,cached after first run
+"Serafim embeddings (all acts, CPU)",,cached after first run
+NMF topic models (7 values of k),0.8,
+k-means on embeddings (7 values of k),6.6,
+"Information extraction, regex (all acts)",1.2,
+A. act type | Baseline (majority class): grid search + final fit,1.4,"final fit 0.6s, inference 0.51 ms/act, model 2.6 MB"
+A. act type | Complement NB (TF-IDF): grid search + final fit,4.4,"final fit 0.7s, inference 0.47 ms/act, model 19.4 MB"
+A. act type | Logistic regression (TF-IDF): grid search + final fit,15.6,"final fit 3.5s, inference 0.45 ms/act, model 10.6 MB"
+A. act type | Linear SVM (TF-IDF): grid search + final fit,4.8,"final fit 1.2s, inference 0.46 ms/act, model 10.6 MB"
+A. act type | Logistic regression (Serafim embeddings): grid search + final fit,0.9,"final fit 0.2s, inference 25.08 ms/act, model 435.8 MB"
+B. issuing entity | Baseline (majority class): grid search + final fit,1.4,"final fit 0.6s, inference 0.46 ms/act, model 2.6 MB"
+B. issuing entity | Complement NB (TF-IDF): grid search + final fit,3.7,"final fit 0.6s, inference 0.47 ms/act, model 12.6 MB"
+B. issuing entity | Logistic regression (TF-IDF): grid search + final fit,9.0,"final fit 2.1s, inference 0.45 ms/act, model 7.3 MB"
+B. issuing entity | Linear SVM (TF-IDF): grid search + final fit,4.3,"final fit 1.0s, inference 0.45 ms/act, model 7.3 MB"
+B. issuing entity | Logistic regression (Serafim embeddings): grid search + final fit,0.7,"final fit 0.1s, inference 25.08 ms/act, model 435.7 MB"
