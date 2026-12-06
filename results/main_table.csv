@@ -1,11 +1,11 @@
 task,model,F1-macro CV (dev),F1-macro,95% CI,CI low,CI high,accuracy,inference (ms/act)
-A. act type,Baseline (majority class),0.041,0.037,"[0.035, 0.039]",0.035,0.039,0.284,0.511
-A. act type,Complement NB (TF-IDF),0.898,0.92,"[0.902, 0.936]",0.902,0.936,0.932,0.469
-A. act type,Logistic regression (TF-IDF),0.947,0.974,"[0.964, 0.984]",0.964,0.984,0.981,0.455
-A. act type,Linear SVM (TF-IDF),0.954,0.974,"[0.963, 0.984]",0.963,0.984,0.982,0.459
-A. act type,Logistic regression (Serafim embeddings),0.806,0.832,"[0.812, 0.852]",0.812,0.852,0.825,25.082
-B. issuing entity,Baseline (majority class),0.074,0.069,"[0.065, 0.072]",0.065,0.072,0.317,0.456
-B. issuing entity,Complement NB (TF-IDF),0.916,0.932,"[0.889, 0.957]",0.889,0.957,0.931,0.473
-B. issuing entity,Logistic regression (TF-IDF),0.944,0.963,"[0.929, 0.988]",0.929,0.988,0.981,0.448
-B. issuing entity,Linear SVM (TF-IDF),0.949,0.974,"[0.944, 0.992]",0.944,0.992,0.985,0.451
-B. issuing entity,Logistic regression (Serafim embeddings),0.867,0.888,"[0.848, 0.917]",0.848,0.917,0.861,25.082
+A. act type,Baseline (majority class),0.041,0.037,"[0.035, 0.039]",0.035,0.039,0.284,0.441
+A. act type,Complement NB (TF-IDF),0.898,0.92,"[0.902, 0.936]",0.902,0.936,0.932,0.421
+A. act type,Logistic regression (TF-IDF),0.947,0.974,"[0.964, 0.984]",0.964,0.984,0.981,0.424
+A. act type,Linear SVM (TF-IDF),0.954,0.974,"[0.963, 0.984]",0.963,0.984,0.982,0.42
+A. act type,Logistic regression (Serafim embeddings),0.806,0.832,"[0.812, 0.852]",0.812,0.852,0.825,23.586
+B. issuing entity,Baseline (majority class),0.074,0.069,"[0.065, 0.072]",0.065,0.072,0.317,0.421
+B. issuing entity,Complement NB (TF-IDF),0.916,0.932,"[0.889, 0.957]",0.889,0.957,0.931,0.423
+B. issuing entity,Logistic regression (TF-IDF),0.944,0.963,"[0.929, 0.988]",0.929,0.988,0.981,0.424
+B. issuing entity,Linear SVM (TF-IDF),0.949,0.974,"[0.944, 0.992]",0.944,0.992,0.985,0.421
+B. issuing entity,Logistic regression (Serafim embeddings),0.867,0.888,"[0.848, 0.917]",0.848,0.917,0.861,23.586
